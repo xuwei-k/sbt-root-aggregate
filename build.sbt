@@ -1,7 +1,7 @@
 import sbtrelease.ReleasePlugin.autoImport.ReleaseTransformations.*
 
 val sbt2 = scala_version_from_sbt_version.ScalaVersionFromSbtVersion.sbtVersionFromProjectBuildProperties
-def sbt1 = "1.13.1"
+def sbt1 = "1.13.2"
 
 val commonSettings = Def.settings(
   organization := "com.github.xuwei-k",
